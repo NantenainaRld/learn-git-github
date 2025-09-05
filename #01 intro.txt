@@ -1,0 +1,2 @@
+# Git : version system control
+  github: platforme online qui héberge les dépôts 

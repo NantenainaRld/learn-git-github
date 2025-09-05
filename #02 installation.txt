@@ -1,0 +1,7 @@
+#installation 
+  windows : download the exe file
+  linux debian : apt get-install git 
+  termux : pkg install git 
+
+#version: 
+  git --version

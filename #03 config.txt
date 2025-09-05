@@ -1,0 +1,14 @@
+#username config: 
+  git config --global user.name "Nantenaina Rd" //global : user for all config
+  
+#email config : 
+  git config --global user.email "nantenainarld@gmail.com"
+ 
+#view the config :
+  git config --list 
+  
+#show config list origin:
+  git config --list --show-origin
+
+#update config :
+  nano ~/.gitconfig

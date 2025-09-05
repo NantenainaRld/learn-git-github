@@ -1,0 +1,102 @@
+# create a folder for the project :
+  mkdir my-first-project
+  
+# go to the folder : cd my-first-project 
+
+# initialise the repos : 
+  git init //create a local repos //create a .git file
+  
+# create a first file in ide or terminal : nano index.html
+# git knows there is a new file but don't look at this
+# verify with :
+    git status
+    # the new file will be "red" because this file is not in "stagging area"
+    
+# add a file to be looked in stagging area :
+    git add index.html //add this file to be looked
+    git add . //add all files to be looked
+#git status // the file will be green
+
+
+
+
+
+--------------------COMMIT-----------------
+
+# save the update : 
+    git commit -m "index.html added in the project"
+#git status //nothing because no update or insert
+
+
+
+
+--------------------LINK LOCAL PROJECT TO GITHUB ONLINE && PUSH--------------
+
+# login to github.com then create a "new repository"//keep the default setting
+
+# link the repos :
+    git remote add origin https://github.com/NantenainaRld/my-first-project.git
+    
+# upload the file to the repos :
+    git push -u origin main //-u : upstream , to the main branche
+#if error : rename the local branche name :
+    git branch -M main
+#git push -u origin main
+#git ask the login in terminal
+    #create a Personal Access Token(PAT)
+        profil/deleopper setting/personnal acces token/generate new token 
+    #login with the PAT 
+
+----------update url
+    git remote set-url origin https....
+
+
+--------------------BRANCH--------------
+# branch is a parallel versio  of our project (like copy it then use the copy)
+
+# list branch :
+    git branch // *main : current branch with *
+ 
+# create new branch :
+    git branch my-new-branch
+
+# switch branch :
+    git checkout my-new-branch
+    
+# create && switch branch (popular) :
+    git checkout -b my-new-branch
+    
+----------test
+1- we need to create a about page in the new branche
+2- add about page :
+    nano about.html
+3- add && commit :
+    git add about.html
+    gut commit -m "Add of about page"
+3- result : 
+    main //index.html
+    my-new-branch //index.html about.html
+4- in the repos :
+    git push -u origin my-new-branch //one time only
+    //git push //after all time
+    
+    
+    
+    
+--------------------PULL REQUEST || MERGE-------------
+
+# "merge" new branch to the main branch 
+
+# merge branch :
+#go to the main branch :
+    git checkout main
+    #merge :
+        git merge my-new-branch
+        
+# delete a branch (necessary after merging) :
+    git branch -d my-new-branch
+    
+    
+----------pull request (recommanded instead git merge) 
+# create new branch then commit then push 
+# go to the github GUI /repos/pull request/
