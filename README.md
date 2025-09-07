@@ -1,1 +1,1 @@
---------------- LEARN Git && Github by AI, Youtube, Docs---
+----- LEARN Git && Github by AI, Youtube, Docs -----
